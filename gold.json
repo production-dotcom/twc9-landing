@@ -2,15 +2,15 @@
   "status": "success",
   "source": "API ทวีชัย ๙ (goldtraders)",
   "kind": "gold_bar",
-  "buy": 59550.0,
-  "sell": 59750.0,
-  "ornamentBuy": 58366.0,
-  "ornamentSell": 60550.0,
+  "buy": 59800.0,
+  "sell": 60000.0,
+  "ornamentBuy": 58608.56,
+  "ornamentSell": 60800.0,
   "diff": "",
   "stale": false,
   "manual": false,
   "estimated": false,
   "disputed": false,
-  "updated_at": "11/12/2569 เวลา 17:24 น. (ครั้งที่ 45)",
-  "fetched_at": 1797024484
+  "updated_at": "12/12/2569 เวลา 09:03 น. (ครั้งที่ 1)",
+  "fetched_at": 1797074708
 }
